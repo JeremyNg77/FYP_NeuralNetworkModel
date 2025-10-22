@@ -1,0 +1,23 @@
+# Python virtual environment
+yolo_env/
+venv/
+.venv/
+
+# YOLOv8 runs/output folders
+runs/
+
+# Cache files
+__pycache__/
+*.pyc
+.cache/
+
+# IDE/Editor specific files
+.vscode/
+*.ipynb_checkpoints
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Downloaded weights (Generally better to download dynamically)
+*.pt
